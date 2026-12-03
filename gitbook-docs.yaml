@@ -1,0 +1,13 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: Jaspr + Dart — Türkçe Rehber
+  structure:
+    - type: space
+      key: space-rehber
+      title: Jaspr + Dart — Türkçe Rehber
+      path: rehber
+      default: true
+      content:
+        directory: ./
+        language: tr
